@@ -239,9 +239,6 @@ export default function QuizApp() {
           </div>
         )}
       </div>
-      <footer className="mt-8 text-gray-400 text-sm">
-        &copy; {new Date().getFullYear()} CodeCraft Technologies, Pvt Ltd
-      </footer>
     </div>
   );
 }
